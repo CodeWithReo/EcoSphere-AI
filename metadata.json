@@ -1,0 +1,8 @@
+{
+  "name": "EcoSphere",
+  "description": "Comprehensive sustainability platform with carbon calculators, live lifestyle simulators, reward gamification, carbon receipt scanning, and personal coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
